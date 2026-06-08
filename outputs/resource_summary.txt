@@ -1,0 +1,30 @@
+Resource summary
+================
+
+features: 7
+clusters: 32
+threshold: 1.173776
+
+Model storage estimate
+         component  values  float32_bytes  int16_bytes  int8_bytes                            note
+    kmeans_centers     224            896          448         224            cluster centers only
+     scaler_params      14             56           28          14 mean and scale for each feature
+         threshold       1              4            2           1           one anomaly threshold
+total_model_params     239            956          478         239    centers + scaler + threshold
+
+Main runtime buffers
+raw 1-sec buffer int16: 8192 bytes (8.00 KB)
+raw 1-sec buffer float32: 16384 bytes (16.00 KB)
+feature vector float32: 28 bytes
+feature vector int16: 14 bytes
+feature vector int8: 7 bytes
+FFT temp complex64 estimate: 16392 bytes (16.01 KB)
+
+Rough K-means inference cost
+distance ops estimate: 672
+nearest-center comparisons: 31
+
+Desktop inference timing
+windows tested: 8404
+total time: 0.007410 sec
+time per window: 0.000882 ms

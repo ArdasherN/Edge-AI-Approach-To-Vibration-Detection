@@ -1,0 +1,5 @@
+component,values,float32_bytes,int16_bytes,int8_bytes,note
+kmeans_centers,224,896,448,224,cluster centers only
+scaler_params,14,56,28,14,mean and scale for each feature
+threshold,1,4,2,1,one anomaly threshold
+total_model_params,239,956,478,239,centers + scaler + threshold
