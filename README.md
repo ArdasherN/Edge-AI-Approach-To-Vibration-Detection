@@ -1,4 +1,4 @@
-# TinyML Vibration Anomaly Detection for Rotating Machinery
+# Edge-AI-Based-Vibration-Anomaly-Detection
 
 This project builds a compact edge-oriented vibration anomaly detection pipeline for rotating machinery. It uses the Fraunhofer rotating shaft unbalance dataset and simulates a streaming sensor pipeline with activity gating, spectral feature extraction, K-means anomaly scoring, temporal smoothing, and simulated int8 quantization.
 
